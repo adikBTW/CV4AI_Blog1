@@ -5,9 +5,9 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     $minTitleLength = 5;
 
     $host = "192.168.100.88";
-    $dbname = "tester_blog1";
-    $username = "tester";
-    $password = "tester";
+    $dbname = "s2023AdrianVicanek_blog1";
+    $username = "s2023AdrianVicanek";
+    $password = "Student123";
 
 
     if(empty($title)) {

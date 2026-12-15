@@ -11,9 +11,9 @@
 <form method="POST" action="form_control/edit.php">
     <?php
     $host = "192.168.100.88";
-    $dbname = "tester_blog1";
-    $username = "tester";
-    $password = "tester";
+    $dbname = "s2023AdrianVicanek_blog1";
+    $username = "s2023AdrianVicanek";
+    $password = "Student123";
 
     if($_SERVER["REQUEST_METHOD"] == "GET"){
         if(isset($_GET["id"]) && is_numeric($_GET["id"])){
